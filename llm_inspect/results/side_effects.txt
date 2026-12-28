@@ -1,0 +1,2 @@
+qwen3.5-4b-q4km {"FA": {"repairs": 393, "repairs_changing_other_clean_decisions": 10, "other_decisions_changed": 30}, "FB": {"repairs": 207, "repairs_changing_other_clean_decisions": 25, "other_decisions_changed": 299}}
+qwen3.5-9b-q4km {"FA": {"repairs": 393, "repairs_changing_other_clean_decisions": 14, "other_decisions_changed": 35}, "FB": {"repairs": 207, "repairs_changing_other_clean_decisions": 71, "other_decisions_changed": 881}}

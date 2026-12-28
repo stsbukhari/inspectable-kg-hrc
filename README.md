@@ -1,6 +1,6 @@
-# Inspectable knowledge-graph reasoning: fault-injection and MuJoCo blame tests
+# Inspectable knowledge-graph reasoning: fault-injection, LLM-inspector and MuJoCo blame tests
 
-Code, pre-registered designs and per-seed results for two studies in the paper
+Code, pre-registered designs and per-seed results for three studies in the paper
 *Inspectable Knowledge-Graph Reasoning for Human–Robot Collaboration in Assistive Tasks*
 (Bukhari, Qazi and Ware; under review):
 
@@ -16,6 +16,10 @@ Code, pre-registered designs and per-seed results for two studies in the paper
    compared: no recovery, blame the grasp always (as deployed in the original robot trials),
    blame by evidence (held / accepted), and the evidence policy with an imperfect person and
    inspector. 1,600 episodes.
+3. **A language model as the inspector** (`llm_inspect/`). On the seed-0 faults of study 1,
+   an open-weight model (Qwen3.5-4B and -9B, GGUF Q4_K_M, llama.cpp, temperature 0, thinking
+   off) reads the five shown triples and names the wrong ones; they are deleted and the
+   decision recomputed, up to five rounds. 600 faulted decisions per model.
 
 The robot trials re-analysed in the paper come from the first author's doctoral thesis; no
 recordings or data of those trials are in this repository.
@@ -35,6 +39,10 @@ recordings or data of those trials are in this repository.
 | `mj_blame/results/` | reported run (scanned objects, after the fix of deviation 8) |
 | `mj_blame/results_scanned_run1/` | first scanned-object run (deviation 8), with the routine it used |
 | `mj_blame/results_primitives/` | first run with primitive shapes (`scene_primitives.py`, `robot_v1.py`) |
+| `llm_inspect/DESIGN.md` | design written before any run (public copy, see note in file) |
+| `llm_inspect/capture.py`, `llm_inspect.py`, `analyse.py` | replay of the seed-0 faults, LLM inspector, statistics |
+| `llm_inspect/side_effects.py` | exploratory check added after the run |
+| `llm_inspect/results/` | faults (`cases_seed0.json`), per-decision records, every model answer, `summary.json` |
 | `get_assets.sh` | fetches the robot and object models at pinned commits into `assets/` |
 
 ## Reproduce
@@ -62,6 +70,18 @@ for s in 0 1 2 3; do python blame.py ../data/en_edges.tsv --seed $s --n 400 --ou
 python analyse.py results/mjb_seed*.jsonl > results/summary.json
 MUJOCO_GL=egl python fig_scene.py fig_mujoco.png     # optional figure (headless rendering)
 ```
+```bash
+# 4. LLM as inspector (needs a llama.cpp build; about 20 min (4B) and 45 min (9B) on 4 CPU cores)
+cd llm_inspect
+python capture.py ../data/en_edges.tsv results/cases_seed0.json
+llama-server -m Qwen3.5-9B-Q4_K_M.gguf --port 8080 -t 4 -c 1024 --jinja --cache-ram 0 &
+python llm_inspect.py ../data/en_edges.tsv results/cases_seed0.json --model-name qwen3.5-9b-q4km --out my_run.json
+python analyse.py results/llm_qwen4b.json results/llm_qwen9b.json   # -> results/summary.json
+```
+`llm_inspect.py` reads model answers from `<out>.cache.json` when present; copying
+`results/answers_qwen9b.json` there reproduces the reported records without a model.
+The runs used llama.cpp commit fb64e15 and the unsloth GGUF files of Qwen3.5 (Apache-2.0).
+
 `blame.py` appends to its output file and skips episodes already in it, so remove the
 shipped `results/mjb_seed*.jsonl` first to rerun from scratch.
 
@@ -71,6 +91,10 @@ shipped `results/mjb_seed*.jsonl` first to rerun from scratch.
   32–55%; deletions can never be shown; the margin did not flag faults (AUROC about 0.5).
 - MuJoCo, hand-overs completed (EVIDENCE vs deployed GRASP-ONLY): grounding faults 98.7% vs
   0%; grasp faults 97.0% vs 97.0% (no recovery: 68.8%); both 95.5% vs 0%.
+- LLM as inspector, single-term faults (393): Qwen3.5-9B flagged 92.5% of shown inserted
+  triples and 29.7% of shown true ones; it restored 99.0% of decisions, but 51.7% of its
+  repairs deleted a true triple (4B: 68.2%, 23.9%, 80.4%, 36.9%). Neither met the
+  pre-set criterion (at least 80% restored with fewer than 20% of repairs deleting a true triple).
 
 ## Third-party data and models
 - ConceptNet 5.7 (Speer et al., 2017), CC BY-SA 4.0. Not redistributed here.
