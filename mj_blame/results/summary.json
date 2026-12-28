@@ -1,0 +1,371 @@
+{
+ "episodes": 1600,
+ "G_GP_not_flipped_excluded": 9,
+ "N": {
+  "n": 400,
+  "NONE": {
+   "success": [
+    0.998,
+    0.986,
+    1.0
+   ],
+   "k": 399,
+   "attempts_mean": 1.0
+  },
+  "GRASP_ONLY": {
+   "success": [
+    0.998,
+    0.986,
+    1.0
+   ],
+   "k": 399,
+   "attempts_mean": 1.01,
+   "first_blame": {
+    "n": 1,
+    "correct": null,
+    "acc": null,
+    "grasp": 1,
+    "grounding": 0
+   }
+  },
+  "EVIDENCE": {
+   "success": [
+    0.998,
+    0.986,
+    1.0
+   ],
+   "k": 399,
+   "attempts_mean": 1.01,
+   "first_blame": {
+    "n": 1,
+    "correct": null,
+    "acc": null,
+    "grasp": 1,
+    "grounding": 0
+   },
+   "edits_mean_when_repaired": 0.0
+  },
+  "EVIDENCE_IMP": {
+   "success": [
+    0.998,
+    0.986,
+    1.0
+   ],
+   "k": 399,
+   "attempts_mean": 1.06,
+   "first_blame": {
+    "n": 21,
+    "correct": null,
+    "acc": null,
+    "grasp": 1,
+    "grounding": 20
+   },
+   "true_triples_deleted_eps": 0
+  },
+  "mcnemar_EVIDENCE_vs_GRASP_ONLY": [
+   0,
+   0,
+   1.0
+  ]
+ },
+ "G": {
+  "n": 395,
+  "NONE": {
+   "success": [
+    0.0,
+    -0.0,
+    0.01
+   ],
+   "k": 0,
+   "attempts_mean": 1.0
+  },
+  "GRASP_ONLY": {
+   "success": [
+    0.0,
+    -0.0,
+    0.01
+   ],
+   "k": 0,
+   "attempts_mean": 4.0,
+   "first_blame": {
+    "n": 395,
+    "correct": 0,
+    "acc": [
+     0.0,
+     -0.0,
+     0.01
+    ],
+    "grasp": 395,
+    "grounding": 0
+   }
+  },
+  "EVIDENCE": {
+   "success": [
+    0.987,
+    0.971,
+    0.995
+   ],
+   "k": 390,
+   "attempts_mean": 2.04,
+   "first_blame": {
+    "n": 395,
+    "correct": 391,
+    "acc": [
+     0.99,
+     0.974,
+     0.996
+    ],
+    "grasp": 4,
+    "grounding": 391
+   },
+   "edits_mean_when_repaired": 2.34
+  },
+  "EVIDENCE_IMP": {
+   "success": [
+    0.886,
+    0.851,
+    0.914
+   ],
+   "k": 350,
+   "attempts_mean": 2.02,
+   "first_blame": {
+    "n": 360,
+    "correct": 356,
+    "acc": [
+     0.989,
+     0.972,
+     0.996
+    ],
+    "grasp": 4,
+    "grounding": 356
+   },
+   "true_triples_deleted_eps": 75
+  },
+  "mcnemar_EVIDENCE_vs_GRASP_ONLY": [
+   390,
+   0,
+   7.931068241611404e-118
+  ]
+ },
+ "P": {
+  "n": 400,
+  "NONE": {
+   "success": [
+    0.688,
+    0.64,
+    0.731
+   ],
+   "k": 275,
+   "attempts_mean": 1.0
+  },
+  "GRASP_ONLY": {
+   "success": [
+    0.97,
+    0.948,
+    0.983
+   ],
+   "k": 388,
+   "attempts_mean": 1.39,
+   "first_blame": {
+    "n": 125,
+    "correct": 125,
+    "acc": [
+     1.0,
+     0.97,
+     1.0
+    ],
+    "grasp": 125,
+    "grounding": 0
+   }
+  },
+  "EVIDENCE": {
+   "success": [
+    0.97,
+    0.948,
+    0.983
+   ],
+   "k": 388,
+   "attempts_mean": 1.39,
+   "first_blame": {
+    "n": 125,
+    "correct": 125,
+    "acc": [
+     1.0,
+     0.97,
+     1.0
+    ],
+    "grasp": 125,
+    "grounding": 0
+   },
+   "edits_mean_when_repaired": 0.0
+  },
+  "EVIDENCE_IMP": {
+   "success": [
+    0.97,
+    0.948,
+    0.983
+   ],
+   "k": 388,
+   "attempts_mean": 1.44,
+   "first_blame": {
+    "n": 135,
+    "correct": 125,
+    "acc": [
+     0.926,
+     0.869,
+     0.959
+    ],
+    "grasp": 125,
+    "grounding": 10
+   },
+   "true_triples_deleted_eps": 0
+  },
+  "mcnemar_EVIDENCE_vs_GRASP_ONLY": [
+   0,
+   0,
+   1.0
+  ]
+ },
+ "GP": {
+  "n": 396,
+  "NONE": {
+   "success": [
+    0.0,
+    0.0,
+    0.01
+   ],
+   "k": 0,
+   "attempts_mean": 1.0
+  },
+  "GRASP_ONLY": {
+   "success": [
+    0.0,
+    0.0,
+    0.01
+   ],
+   "k": 0,
+   "attempts_mean": 4.0,
+   "first_blame": {
+    "n": 396,
+    "correct": 396,
+    "acc": [
+     1.0,
+     0.99,
+     1.0
+    ],
+    "grasp": 396,
+    "grounding": 0
+   }
+  },
+  "EVIDENCE": {
+   "success": [
+    0.955,
+    0.929,
+    0.971
+   ],
+   "k": 378,
+   "attempts_mean": 2.42,
+   "first_blame": {
+    "n": 396,
+    "correct": 396,
+    "acc": [
+     1.0,
+     0.99,
+     1.0
+    ],
+    "grasp": 141,
+    "grounding": 255
+   },
+   "edits_mean_when_repaired": 2.35
+  },
+  "EVIDENCE_IMP": {
+   "success": [
+    0.828,
+    0.788,
+    0.862
+   ],
+   "k": 328,
+   "attempts_mean": 2.4,
+   "first_blame": {
+    "n": 361,
+    "correct": 361,
+    "acc": [
+     1.0,
+     0.989,
+     1.0
+    ],
+    "grasp": 141,
+    "grounding": 220
+   },
+   "true_triples_deleted_eps": 69
+  },
+  "mcnemar_EVIDENCE_vs_GRASP_ONLY": [
+   378,
+   0,
+   3.248565551764031e-114
+  ]
+ },
+ "P_by_kind": {
+  "offset": {
+   "n": 80,
+   "first_attempt_fail": 35,
+   "NONE": 45,
+   "GRASP_ONLY": 79,
+   "EVIDENCE": 79,
+   "EVIDENCE_IMP": 79
+  },
+  "yaw": {
+   "n": 80,
+   "first_attempt_fail": 19,
+   "NONE": 61,
+   "GRASP_ONLY": 76,
+   "EVIDENCE": 76,
+   "EVIDENCE_IMP": 76
+  },
+  "moved": {
+   "n": 80,
+   "first_attempt_fail": 69,
+   "NONE": 11,
+   "GRASP_ONLY": 75,
+   "EVIDENCE": 75,
+   "EVIDENCE_IMP": 75
+  },
+  "friction": {
+   "n": 80,
+   "first_attempt_fail": 0,
+   "NONE": 80,
+   "GRASP_ONLY": 80,
+   "EVIDENCE": 80,
+   "EVIDENCE_IMP": 80
+  },
+  "mass": {
+   "n": 80,
+   "first_attempt_fail": 2,
+   "NONE": 78,
+   "GRASP_ONLY": 78,
+   "EVIDENCE": 78,
+   "EVIDENCE_IMP": 78
+  }
+ },
+ "criteria": {
+  "EVIDENCE first blame >=90% on G": [
+   0.99,
+   0.974,
+   0.996
+  ],
+  "EVIDENCE first blame >=90% on P": [
+   1.0,
+   0.97,
+   1.0
+  ],
+  "G: EVIDENCE - GRASP_ONLY success >=30 pts, p<.05": [
+   98.7,
+   [
+    390,
+    0,
+    7.931068241611404e-118
+   ]
+  ],
+  "P: EVIDENCE not >2 pts below GRASP_ONLY": 0.0
+ }
+}

@@ -1,0 +1,19 @@
+FA flipped 1586 / 1612
+ hit con (0.997, 0.994, 0.999)
+ hit shared (0.999, 0.995, 1.0)
+ hit rand (0.949, 0.937, 0.959)
+ hit nbr (0.492, 0.468, 0.517)
+ mcnemar con vs rand (80, 3, 1.9721640164489286e-20) vs shared (0, 2, 0.5)
+  restore_con (0.991, 0.984, 0.994)
+  restore_nbr (0.46, 0.435, 0.484)
+  restore_randdel (0.22, 0.2, 0.241)
+  restore_con_imperfect (0.939, 0.926, 0.95)
+ imperfect deleted true edge (0.171, 0.153, 0.19)
+ edits con mean 2.31 inj median 3.0
+FC flipped 1612 abstain 255 median del [2.0, 2, 2.0, 2] [0.75, 0.769, 0.756, 0.727]
+FB100 broken 174 of 8060 {'con': (0.552, 0.478, 0.624), 'rand': (0.511, 0.438, 0.585), 'nbr': (0.0, 0.0, 0.022)}
+   single repair restored (0.497, 0.419, 0.575) propagated mean 0.08 repairs w harm 3 / 155
+   sequential still broken 75 / 174 auroc mean 0.457 range 0.2 0.766
+FB400 broken 713 of 8060 {'con': (0.323, 0.289, 0.358), 'rand': (0.297, 0.265, 0.332), 'nbr': (0.01, 0.005, 0.02)}
+   single repair restored (0.305, 0.245, 0.372) propagated mean 0.12 repairs w harm 14 / 200
+   sequential still broken 522 / 713 auroc mean 0.568 range 0.342 0.792

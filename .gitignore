@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+assets/
+data/
+MUJOCO_LOG.TXT
+*.png

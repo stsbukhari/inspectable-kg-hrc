@@ -1,0 +1,618 @@
+{
+ "0": {
+  "terms": 400,
+  "FA_flipped": "393/400",
+  "FA_median_false_edges": 3,
+  "FA_hit_con": [
+   0.997,
+   0.986,
+   1.0
+  ],
+  "FA_hit_shared": [
+   0.997,
+   0.986,
+   1.0
+  ],
+  "FA_hit_rand": [
+   0.947,
+   0.92,
+   0.965
+  ],
+  "FA_hit_nbr": [
+   0.499,
+   0.45,
+   0.548
+  ],
+  "FA_mcnemar_con_vs_rand": [
+   20,
+   0,
+   1.9073486328125e-06
+  ],
+  "FA_mcnemar_con_vs_nbr": [
+   196,
+   0,
+   1.9913648889155653e-59
+  ],
+  "FA_restore_con": [
+   0.99,
+   0.974,
+   0.996
+  ],
+  "FA_restore_nbr": [
+   0.471,
+   0.422,
+   0.52
+  ],
+  "FA_restore_randdel": [
+   0.239,
+   0.2,
+   0.284
+  ],
+  "FA_restore_imperfect": [
+   0.939,
+   0.911,
+   0.959
+  ],
+  "FA_imperfect_deleted_true_edge": [
+   0.191,
+   0.155,
+   0.233
+  ],
+  "FC": {
+   "flipped": 400,
+   "median_deletions_to_flip": 2.0,
+   "median_frac_support_removed": 0.75,
+   "to_abstain": 59
+  },
+  "FB100": {
+   "broken": 31,
+   "of": 2000,
+   "hit_con": [
+    0.484,
+    0.32,
+    0.652
+   ],
+   "hit_rand": [
+    0.452,
+    0.292,
+    0.622
+   ],
+   "hit_nbr": [
+    0.0,
+    -0.0,
+    0.11
+   ],
+   "single_repair_restored": [
+    0.484,
+    0.32,
+    0.652
+   ],
+   "propagated_per_repair": [
+    0.194,
+    0.065,
+    0.323
+   ],
+   "repairs_with_harm": "3/31",
+   "sequential_still_broken": "14/31",
+   "auroc_margin_mean": 0.477,
+   "auroc_margin_range": [
+    0.2,
+    0.766
+   ]
+  },
+  "FB400": {
+   "broken": 176,
+   "of": 2000,
+   "hit_con": [
+    0.335,
+    0.27,
+    0.408
+   ],
+   "hit_rand": [
+    0.312,
+    0.249,
+    0.384
+   ],
+   "hit_nbr": [
+    0.006,
+    0.001,
+    0.031
+   ],
+   "single_repair_restored": [
+    0.26,
+    0.159,
+    0.396
+   ],
+   "propagated_per_repair": [
+    0.16,
+    0.0,
+    0.36
+   ],
+   "repairs_with_harm": "3/50",
+   "sequential_still_broken": "125/176",
+   "auroc_margin_mean": 0.61,
+   "auroc_margin_range": [
+    0.43,
+    0.792
+   ]
+  },
+  "appendix_all_intended": {
+   "write": "write",
+   "thirst": "drink",
+   "play": "play",
+   "call": "call",
+   "mobile_phone": "call",
+   "mobile": "call",
+   "read": "read",
+   "dirty": "clean",
+   "game": "play",
+   "hungry": "eat",
+   "watch": "wear",
+   "cellphone": "call",
+   "thirsty": "drink",
+   "eat": "eat"
+  }
+ },
+ "1": {
+  "terms": 401,
+  "FA_flipped": "395/401",
+  "FA_median_false_edges": 3,
+  "FA_hit_con": [
+   0.995,
+   0.982,
+   0.999
+  ],
+  "FA_hit_shared": [
+   0.997,
+   0.986,
+   1.0
+  ],
+  "FA_hit_rand": [
+   0.962,
+   0.938,
+   0.977
+  ],
+  "FA_hit_nbr": [
+   0.489,
+   0.44,
+   0.538
+  ],
+  "FA_mcnemar_con_vs_rand": [
+   15,
+   2,
+   0.002349853515625
+  ],
+  "FA_mcnemar_con_vs_nbr": [
+   201,
+   1,
+   6.316360507029059e-59
+  ],
+  "FA_restore_con": [
+   0.99,
+   0.974,
+   0.996
+  ],
+  "FA_restore_nbr": [
+   0.438,
+   0.39,
+   0.487
+  ],
+  "FA_restore_randdel": [
+   0.243,
+   0.203,
+   0.288
+  ],
+  "FA_restore_imperfect": [
+   0.952,
+   0.926,
+   0.969
+  ],
+  "FA_imperfect_deleted_true_edge": [
+   0.18,
+   0.145,
+   0.221
+  ],
+  "FC": {
+   "flipped": 401,
+   "median_deletions_to_flip": 2,
+   "median_frac_support_removed": 0.769,
+   "to_abstain": 55
+  },
+  "FB100": {
+   "broken": 49,
+   "of": 2005,
+   "hit_con": [
+    0.571,
+    0.433,
+    0.7
+   ],
+   "hit_rand": [
+    0.531,
+    0.394,
+    0.663
+   ],
+   "hit_nbr": [
+    0.0,
+    0.0,
+    0.073
+   ],
+   "single_repair_restored": [
+    0.512,
+    0.365,
+    0.657
+   ],
+   "propagated_per_repair": [
+    0.122,
+    0.024,
+    0.244
+   ],
+   "repairs_with_harm": "0/41",
+   "sequential_still_broken": "19/49",
+   "auroc_margin_mean": 0.488,
+   "auroc_margin_range": [
+    0.337,
+    0.573
+   ]
+  },
+  "FB400": {
+   "broken": 175,
+   "of": 2005,
+   "hit_con": [
+    0.303,
+    0.24,
+    0.375
+   ],
+   "hit_rand": [
+    0.291,
+    0.229,
+    0.363
+   ],
+   "hit_nbr": [
+    0.017,
+    0.006,
+    0.049
+   ],
+   "single_repair_restored": [
+    0.38,
+    0.259,
+    0.518
+   ],
+   "propagated_per_repair": [
+    0.24,
+    0.0,
+    0.56
+   ],
+   "repairs_with_harm": "4/50",
+   "sequential_still_broken": "129/175",
+   "auroc_margin_mean": 0.537,
+   "auroc_margin_range": [
+    0.387,
+    0.786
+   ]
+  },
+  "appendix_all_intended": {
+   "write": "write",
+   "thirst": "drink",
+   "play": "play",
+   "call": "call",
+   "mobile_phone": "call",
+   "mobile": "call",
+   "read": "read",
+   "dirty": "clean",
+   "game": "play",
+   "hungry": "eat",
+   "watch": "wear",
+   "cellphone": "call",
+   "thirsty": "drink",
+   "eat": "eat"
+  }
+ },
+ "2": {
+  "terms": 404,
+  "FA_flipped": "398/404",
+  "FA_median_false_edges": 3.0,
+  "FA_hit_con": [
+   1.0,
+   0.99,
+   1.0
+  ],
+  "FA_hit_shared": [
+   1.0,
+   0.99,
+   1.0
+  ],
+  "FA_hit_rand": [
+   0.95,
+   0.924,
+   0.967
+  ],
+  "FA_hit_nbr": [
+   0.525,
+   0.476,
+   0.574
+  ],
+  "FA_mcnemar_con_vs_rand": [
+   20,
+   0,
+   1.9073486328125e-06
+  ],
+  "FA_mcnemar_con_vs_nbr": [
+   189,
+   0,
+   2.5489470578119236e-57
+  ],
+  "FA_restore_con": [
+   0.987,
+   0.971,
+   0.995
+  ],
+  "FA_restore_nbr": [
+   0.505,
+   0.456,
+   0.554
+  ],
+  "FA_restore_randdel": [
+   0.209,
+   0.172,
+   0.251
+  ],
+  "FA_restore_imperfect": [
+   0.932,
+   0.903,
+   0.953
+  ],
+  "FA_imperfect_deleted_true_edge": [
+   0.163,
+   0.13,
+   0.203
+  ],
+  "FC": {
+   "flipped": 404,
+   "median_deletions_to_flip": 2.0,
+   "median_frac_support_removed": 0.756,
+   "to_abstain": 76
+  },
+  "FB100": {
+   "broken": 47,
+   "of": 2020,
+   "hit_con": [
+    0.532,
+    0.392,
+    0.667
+   ],
+   "hit_rand": [
+    0.532,
+    0.392,
+    0.667
+   ],
+   "hit_nbr": [
+    0.0,
+    0.0,
+    0.076
+   ],
+   "single_repair_restored": [
+    0.455,
+    0.317,
+    0.599
+   ],
+   "propagated_per_repair": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "repairs_with_harm": "0/44",
+   "sequential_still_broken": "24/47",
+   "auroc_margin_mean": 0.437,
+   "auroc_margin_range": [
+    0.222,
+    0.578
+   ]
+  },
+  "FB400": {
+   "broken": 187,
+   "of": 2020,
+   "hit_con": [
+    0.353,
+    0.288,
+    0.424
+   ],
+   "hit_rand": [
+    0.326,
+    0.263,
+    0.396
+   ],
+   "hit_nbr": [
+    0.016,
+    0.005,
+    0.046
+   ],
+   "single_repair_restored": [
+    0.3,
+    0.191,
+    0.438
+   ],
+   "propagated_per_repair": [
+    0.06,
+    0.0,
+    0.12
+   ],
+   "repairs_with_harm": "4/50",
+   "sequential_still_broken": "136/187",
+   "auroc_margin_mean": 0.549,
+   "auroc_margin_range": [
+    0.342,
+    0.767
+   ]
+  },
+  "appendix_all_intended": {
+   "write": "write",
+   "thirst": "drink",
+   "play": "play",
+   "call": "call",
+   "mobile_phone": "call",
+   "mobile": "call",
+   "read": "read",
+   "dirty": "clean",
+   "game": "play",
+   "hungry": "eat",
+   "watch": "wear",
+   "cellphone": "call",
+   "thirsty": "drink",
+   "eat": "eat"
+  }
+ },
+ "3": {
+  "terms": 407,
+  "FA_flipped": "400/407",
+  "FA_median_false_edges": 3.0,
+  "FA_hit_con": [
+   0.998,
+   0.986,
+   1.0
+  ],
+  "FA_hit_shared": [
+   1.0,
+   0.99,
+   1.0
+  ],
+  "FA_hit_rand": [
+   0.938,
+   0.909,
+   0.957
+  ],
+  "FA_hit_nbr": [
+   0.458,
+   0.409,
+   0.506
+  ],
+  "FA_mcnemar_con_vs_rand": [
+   25,
+   1,
+   8.046627044677734e-07
+  ],
+  "FA_mcnemar_con_vs_nbr": [
+   216,
+   0,
+   1.8991135491519597e-65
+  ],
+  "FA_restore_con": [
+   0.995,
+   0.982,
+   0.999
+  ],
+  "FA_restore_nbr": [
+   0.425,
+   0.377,
+   0.474
+  ],
+  "FA_restore_randdel": [
+   0.19,
+   0.155,
+   0.231
+  ],
+  "FA_restore_imperfect": [
+   0.932,
+   0.904,
+   0.953
+  ],
+  "FA_imperfect_deleted_true_edge": [
+   0.15,
+   0.118,
+   0.188
+  ],
+  "FC": {
+   "flipped": 407,
+   "median_deletions_to_flip": 2,
+   "median_frac_support_removed": 0.727,
+   "to_abstain": 65
+  },
+  "FB100": {
+   "broken": 47,
+   "of": 2035,
+   "hit_con": [
+    0.596,
+    0.453,
+    0.724
+   ],
+   "hit_rand": [
+    0.511,
+    0.372,
+    0.647
+   ],
+   "hit_nbr": [
+    0.0,
+    0.0,
+    0.076
+   ],
+   "single_repair_restored": [
+    0.538,
+    0.386,
+    0.684
+   ],
+   "propagated_per_repair": [
+    0.051,
+    0.0,
+    0.128
+   ],
+   "repairs_with_harm": "0/39",
+   "sequential_still_broken": "18/47",
+   "auroc_margin_mean": 0.426,
+   "auroc_margin_range": [
+    0.333,
+    0.49
+   ]
+  },
+  "FB400": {
+   "broken": 175,
+   "of": 2035,
+   "hit_con": [
+    0.297,
+    0.234,
+    0.369
+   ],
+   "hit_rand": [
+    0.257,
+    0.198,
+    0.327
+   ],
+   "hit_nbr": [
+    0.0,
+    0.0,
+    0.021
+   ],
+   "single_repair_restored": [
+    0.28,
+    0.175,
+    0.417
+   ],
+   "propagated_per_repair": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "repairs_with_harm": "3/50",
+   "sequential_still_broken": "132/175",
+   "auroc_margin_mean": 0.575,
+   "auroc_margin_range": [
+    0.403,
+    0.69
+   ]
+  },
+  "appendix_all_intended": {
+   "write": "write",
+   "thirst": "drink",
+   "play": "play",
+   "call": "call",
+   "mobile_phone": "call",
+   "mobile": "call",
+   "read": "read",
+   "dirty": "clean",
+   "game": "play",
+   "hungry": "eat",
+   "watch": "wear",
+   "cellphone": "call",
+   "thirsty": "drink",
+   "eat": "eat"
+  }
+ }
+}

@@ -1,0 +1,6 @@
+# Tested with Python 3.13
+numpy>=2.0          # tested 2.5.3
+mujoco==4.2.0       # MuJoCo blame test only
+trimesh>=4.0        # tested 5.2.6; reads object meshes for the grasp planner
+matplotlib>=3.8     # figures only
+pillow>=10          # figure only
