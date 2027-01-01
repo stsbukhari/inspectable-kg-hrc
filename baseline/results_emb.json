@@ -1,0 +1,168 @@
+{
+ "scenarios": [
+  {
+   "text": "I want to play.",
+   "gold": "play",
+   "pred": "play",
+   "margin": 0.1595
+  },
+  {
+   "text": "Give me anything to play.",
+   "gold": "play",
+   "pred": "play",
+   "margin": 0.1484
+  },
+  {
+   "text": "I want to make a call.",
+   "gold": "call",
+   "pred": "call",
+   "margin": 0.1769
+  },
+  {
+   "text": "Where is my mobile phone?",
+   "gold": "call",
+   "pred": "call",
+   "margin": 0.0956
+  },
+  {
+   "text": "My hands are dirty.",
+   "gold": "clean",
+   "pred": "clean",
+   "margin": 0.1041
+  },
+  {
+   "text": "Give me something to eat.",
+   "gold": "eat",
+   "pred": "eat",
+   "margin": 0.125
+  },
+  {
+   "text": "I am hungry.",
+   "gold": "eat",
+   "pred": "eat",
+   "margin": 0.1072
+  },
+  {
+   "text": "I am feeling hungry.",
+   "gold": "eat",
+   "pred": "eat",
+   "margin": 0.0904
+  },
+  {
+   "text": "I want to eat something.",
+   "gold": "eat",
+   "pred": "eat",
+   "margin": 0.1073
+  },
+  {
+   "text": "I am feeling thirsty.",
+   "gold": "drink",
+   "pred": "drink",
+   "margin": 0.1069
+  },
+  {
+   "text": "I want to write something.",
+   "gold": "write",
+   "pred": "write",
+   "margin": 0.1285
+  },
+  {
+   "text": "Did you have something for me to read?",
+   "gold": "read",
+   "pred": "read",
+   "margin": 0.0728
+  },
+  {
+   "text": "Can you give me the watch?",
+   "gold": "wear",
+   "pred": "wear",
+   "margin": 0.0027
+  }
+ ],
+ "terms": [
+  {
+   "text": "read",
+   "gold": "read",
+   "pred": "read",
+   "margin": 0.1212
+  },
+  {
+   "text": "write",
+   "gold": "write",
+   "pred": "write",
+   "margin": 0.1603
+  },
+  {
+   "text": "thirst",
+   "gold": "drink",
+   "pred": "drink",
+   "margin": 0.0994
+  },
+  {
+   "text": "play",
+   "gold": "play",
+   "pred": "play",
+   "margin": 0.186
+  },
+  {
+   "text": "call",
+   "gold": "call",
+   "pred": "call",
+   "margin": 0.2188
+  },
+  {
+   "text": "mobile phone",
+   "gold": "call",
+   "pred": "call",
+   "margin": 0.0668
+  },
+  {
+   "text": "mobile",
+   "gold": "call",
+   "pred": "call",
+   "margin": 0.0308
+  },
+  {
+   "text": "phone",
+   "gold": "call",
+   "pred": "call",
+   "margin": 0.0997
+  },
+  {
+   "text": "dirty",
+   "gold": "clean",
+   "pred": "clean",
+   "margin": 0.1263
+  },
+  {
+   "text": "eat",
+   "gold": "eat",
+   "pred": "eat",
+   "margin": 0.1465
+  },
+  {
+   "text": "hungry",
+   "gold": "eat",
+   "pred": "eat",
+   "margin": 0.1088
+  },
+  {
+   "text": "watch",
+   "gold": "wear",
+   "pred": "play",
+   "margin": 0.0126
+  },
+  {
+   "text": "cellphone",
+   "gold": "call",
+   "pred": "call",
+   "margin": 0.0792
+  },
+  {
+   "text": "thirsty",
+   "gold": "drink",
+   "pred": "drink",
+   "margin": 0.1248
+  }
+ ]
+}

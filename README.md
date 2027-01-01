@@ -39,6 +39,7 @@ recordings or data of those trials are in this repository.
 | `mj_blame/results/` | reported run (scanned objects, after the fix of deviation 8) |
 | `mj_blame/results_scanned_run1/` | first scanned-object run (deviation 8), with the routine it used |
 | `mj_blame/results_primitives/` | first run with primitive shapes (`scene_primitives.py`, `robot_v1.py`) |
+| `baseline/` | embedding and zero-shot language-model baselines on the 13 scenarios and 14 query terms (design, code, results) |
 | `llm_inspect/DESIGN.md` | design written before any run (public copy, see note in file) |
 | `llm_inspect/capture.py`, `llm_inspect.py`, `analyse.py` | replay of the seed-0 faults, LLM inspector, statistics |
 | `llm_inspect/side_effects.py` | exploratory check added after the run |

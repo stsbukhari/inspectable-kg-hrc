@@ -1,0 +1,168 @@
+{
+ "scenarios": [
+  {
+   "text": "I want to play.",
+   "gold": "play",
+   "pred": "play",
+   "reply": "play"
+  },
+  {
+   "text": "Give me anything to play.",
+   "gold": "play",
+   "pred": "play",
+   "reply": "play"
+  },
+  {
+   "text": "I want to make a call.",
+   "gold": "call",
+   "pred": "call",
+   "reply": "call"
+  },
+  {
+   "text": "Where is my mobile phone?",
+   "gold": "call",
+   "pred": "call",
+   "reply": "call"
+  },
+  {
+   "text": "My hands are dirty.",
+   "gold": "clean",
+   "pred": "clean",
+   "reply": "clean"
+  },
+  {
+   "text": "Give me something to eat.",
+   "gold": "eat",
+   "pred": "eat",
+   "reply": "eat"
+  },
+  {
+   "text": "I am hungry.",
+   "gold": "eat",
+   "pred": "eat",
+   "reply": "eat"
+  },
+  {
+   "text": "I am feeling hungry.",
+   "gold": "eat",
+   "pred": "eat",
+   "reply": "eat"
+  },
+  {
+   "text": "I want to eat something.",
+   "gold": "eat",
+   "pred": "eat",
+   "reply": "eat"
+  },
+  {
+   "text": "I am feeling thirsty.",
+   "gold": "drink",
+   "pred": "drink",
+   "reply": "drink"
+  },
+  {
+   "text": "I want to write something.",
+   "gold": "write",
+   "pred": "write",
+   "reply": "write"
+  },
+  {
+   "text": "Did you have something for me to read?",
+   "gold": "read",
+   "pred": "read",
+   "reply": "read"
+  },
+  {
+   "text": "Can you give me the watch?",
+   "gold": "wear",
+   "pred": "wear",
+   "reply": "wear"
+  }
+ ],
+ "terms": [
+  {
+   "text": "read",
+   "gold": "read",
+   "pred": "read",
+   "reply": "read"
+  },
+  {
+   "text": "write",
+   "gold": "write",
+   "pred": "write",
+   "reply": "write"
+  },
+  {
+   "text": "thirst",
+   "gold": "drink",
+   "pred": "drink",
+   "reply": "drink"
+  },
+  {
+   "text": "play",
+   "gold": "play",
+   "pred": "play",
+   "reply": "play"
+  },
+  {
+   "text": "call",
+   "gold": "call",
+   "pred": "call",
+   "reply": "call"
+  },
+  {
+   "text": "mobile-phone",
+   "gold": "call",
+   "pred": "call",
+   "reply": "call"
+  },
+  {
+   "text": "mobile",
+   "gold": "call",
+   "pred": "call",
+   "reply": "call"
+  },
+  {
+   "text": "phone",
+   "gold": "call",
+   "pred": "call",
+   "reply": "call"
+  },
+  {
+   "text": "dirty",
+   "gold": "clean",
+   "pred": "clean",
+   "reply": "clean"
+  },
+  {
+   "text": "eat",
+   "gold": "eat",
+   "pred": "eat",
+   "reply": "eat"
+  },
+  {
+   "text": "hungry",
+   "gold": "eat",
+   "pred": "eat",
+   "reply": "eat"
+  },
+  {
+   "text": "watch",
+   "gold": "wear",
+   "pred": "wear",
+   "reply": "wear"
+  },
+  {
+   "text": "cellphone",
+   "gold": "call",
+   "pred": "call",
+   "reply": "call"
+  },
+  {
+   "text": "thirsty",
+   "gold": "drink",
+   "pred": "drink",
+   "reply": "drink"
+  }
+ ]
+}
