@@ -30,7 +30,7 @@ recordings or data of those trials are in this repository.
 | `prepare_conceptnet.py` | builds the English edge list from the ConceptNet 5.7 assertions file |
 | `kg_repair/DESIGN.md` | pre-registered design with dated deviations (public copy, see note in file) |
 | `kg_repair/kg_repair.py` | grounding, explanation, repair and fault injection (F-A, F-B, F-C, Q4) |
-| `kg_repair/summarise.py`, `pool.py`, `fig_hits.py` | per-seed and pooled statistics, figure |
+| `kg_repair/summarise.py`, `pool.py`, `fig_hits.py`, `timing.py` | per-seed and pooled statistics, figure, per-term timing |
 | `kg_repair/results_seed{0..3}.json`, `summary.json`, `pooled.txt`, `RESULTS.md` | reported run |
 | `kg_repair/run1_rng_bug/` | first run, superseded (deviation 2) |
 | `kg_repair/explore_2712/` | exploratory fields added later (deviation 4); pre-registered fields identical |
