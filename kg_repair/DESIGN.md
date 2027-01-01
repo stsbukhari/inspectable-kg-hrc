@@ -1,7 +1,8 @@
 # Can the grounding knowledge be inspected and repaired? Pre-registered design
 
 > **Public copy.** This is the pre-registered design as written, with only the authors'
-> internal project notes removed (who asked for the test, working-folder names, and notes on
+> internal project notes removed (who asked for the test, working-folder names, the name of a
+> journal the work was once sent to, and notes on
 > how this study differs from the authors' other unpublished manuscripts). Questions, faults,
 > measures, criteria and deviations are unchanged. The authors can provide the original file,
 > whose SHA-256 is given below, on request.
@@ -12,7 +13,7 @@ Written 2026-12-25 ~16:35 UTC, BEFORE any fault-injection run. Do not edit after
 first run except to append a dated "Deviations" section.
 
 ## Question
-The EAAI paper's grounding maps a query term q to one of eight affordance classes by the
+The paper's grounding maps a query term q to one of eight affordance classes by the
 Jaccard overlap of neighbour sets in a ConceptNet graph (the procedure of Bukhari & Qazi
 2021, with correct set semantics). The paper claims the knowledge is
 inspectable and correctable. We test that claim mechanically, without participants:
